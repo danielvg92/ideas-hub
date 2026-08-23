@@ -24,7 +24,7 @@ ideas-hub/
 
 | Idea | Status | Tags | Captured |
 |------|--------|------|----------|
-| _No ideas yet — capture your first one!_ | | | |
+| [Home Assistant Smart Home](inbox/home-assistant-smart-home/idea.md) | inbox | home-automation, iot, home-assistant, smart-home | 2026-08-23 |
 
 ## Notion Sync
 
