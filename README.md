@@ -2,6 +2,8 @@
 
 Central incubator for project ideas. Capture → Mature → Roadmap → Execute.
 
+**Repository:** https://github.com/danielvg92/ideas-hub
+
 ## Structure
 
 ```
