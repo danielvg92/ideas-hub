@@ -1,0 +1,11 @@
+# Notion sync config — DO NOT COMMIT
+.notion-sync.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
