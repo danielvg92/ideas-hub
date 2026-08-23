@@ -28,4 +28,24 @@ ideas-hub/
 
 ## Notion Sync
 
-Mobile capture via Notion is available. See `assets/notion-sync-guide.md` in the ideas-hub skill for setup.
+✅ **Configured and ready.**
+
+- **Database**: [Ideas Hub](https://app.notion.com/780af6fa548041a0bfdef408ad4b5259)
+- **Direction**: Bidirectional (Notion ↔ Hub)
+- **Config**: `.notion-sync.json` (gitignored for security)
+
+### Properties
+| Notion Property | Type | Values |
+|-----------------|------|--------|
+| Title | title | Idea name |
+| Status | select | inbox, cocinando, activo, archive |
+| Tags | multi-select | Custom tags |
+| Description | rich_text | Original idea |
+| Slug | rich_text | kebab-case identifier |
+| Capturada | date | Capture date |
+| Prioridad | select | baja, media, alta, critica |
+
+### Usage
+- **Mobile capture**: Add idea in Notion → sync to repo
+- **Repo changes**: Push to GitHub → reflect in Notion
+- **Sync command**: `ideas-hub sync` (when implemented)
